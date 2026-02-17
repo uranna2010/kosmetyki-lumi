@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Skincare Brand</title>
+<style>
+  /* 🌿 Kolory i fonty */
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:wght@300&display=swap');
+
+  body {
+    margin:0;
+    font-family: 'Inter', sans-serif;
+    color: #1A1A1A;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 300;
+    margin:0;
+  }
+
+  h1 { font-size: 54px; letter-spacing: 2px; text-align:center; }
+  h2 { font-size: 38px; letter-spacing: 2px; margin-bottom:30px; }
+  h3 { font-size: 20px; font-weight: 300; margin-top:20px; }
+
+  p {
+    font-size:16px;
+    line-height:1.6;
+    letter-spacing:0.5px;
+    color: #555;
+    margin-top:10px;
+  }
+
+  a {
+    text-decoration:none;
+    color: inherit;
+  }
+
+  /* 🌿 Hero */
+  .hero {
+    background: linear-gradient(145deg, #C0C0C0 0%, #DBC7C7 100%);
+    color: #1A1A1A;
+    padding:120px 10%;
+    text-align:center;
+  }
+
+  .hero p {
+    max-width:650px;
+    margin:20px auto;
+    color:#4D4D4D;
+  }
+
+  .cta-button {
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 30px;
+    border:1px solid #1A1A1A;
+    font-size:14px;
+    letter-spacing:2px;
+    font-weight:400;
+    transition: all 0.3s ease;
+    cursor:pointer;
+  }
+
+  .cta-button:hover {
+    background-color:#1A1A1A;
+    color:#FFFFFF;
+    transform: scale(1.05);
+  }
+
+  /* 🌿 Section Common */
+  section {
+    padding:100px 10%;
+    opacity:0;
+    transform: translateY(20px);
+    transition: all 0.8s ease;
+  }
+
+  section.visible {
+    opacity:1;
+    transform: translateY(0);
+  }
+
+  /* 🌿 Products */
+  .products-grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:60px;
+  }
+
+  .product-card {
+    background:#FFFFFF;
+    padding:25px;
+    border-radius:12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    text-align:center;
+  }
+
+  .product-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  }
+
+  .product-card img {
+    width:100%;
+    border-radius:8px;
+  }
+
+  /* 🌿 Modelki */
+  .models-grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+  }
+
+  .model-card img {
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+    border:1px solid #E0D7D7;
+  }
+
+  /* 🌿 Contact */
+  .contact p {
+    margin-top:10px;
+  }
+
+  /* 🌿 Footer */
+  footer {
+    padding:50px 10%;
+    border-top:1px solid #E0D7D7;
+    font-size:13px;
+    letter-spacing:1px;
+    color:#777;
+    text-align:center;
+  }
+
+  /* 🌿 Responsywność */
+  @media(max-width:768px){
+    h1{font-size:42px;}
+    h2{font-size:32px;}
+    section{padding:70px 8%;}
+  }
+
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>Elegancja w codziennej pielęgnacji</h1>
+  <p>Odkryj naszą luksusową linię produktów odmładzających, które łączą skuteczność i międzynarodowy design.</p >
+  <a class="cta-button" href=" ">Odkryj Kolekcję</a >
+</section>
+
+<!-- Produkty -->
+<section id="products">
+  <h2>Flagowe produkty</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      < img src="https://images.unsplash.com/photo-1600185366100-99114e0f8ee7?crop=entropy&fit=crop&w=800&q=80" alt="Maska na twarz">
+      <h3>Maska na twarz</h3>
+      <p>Intensywnie nawilżająca i odmładzająca maska do twarzy.</p >
+    </div>
+    <div class="product-card">
+      < img src="https://images.unsplash.com/photo-1600185366115-5b1bc18d9c31?crop=entropy&fit=crop&w=800&q=80" alt="Serum do twarzy">
+      <h3>Serum do twarzy</h3>
+      <p>Lekka formuła z witaminami dla zdrowej i promiennej skóry.</p >
+    </div>
+  </div>
+</section>
+
+<!-- O marce -->
+<section>
+  <h2>O marce</h2>
+  <p>Nasza marka łączy luksus i skuteczność. Produkty są tworzone z myślą o kobietach i mężczyznach z całego świata, oferując wyjątkową jakość i elegancki design.</p >
+</section>
+
+<!-- Modelki / Global Beauty -->
+<section>
+  <h2>Globalne piękno</h2>
+  <div class="models-grid">
+    <div class="model-card">< img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?crop=entropy&fit=crop&w=800&q=80" alt="Europa"></div>
+    <div class="model-card">< img src="https://images.unsplash.com/photo-1607746862045-8b55a6cf65e0?crop=entropy&fit=crop&w=800&q=80" alt="Azja"></div>
+    <div class="model-card">< img src="https://images.unsplash.com/photo-1607746882047-96d96f65e1f7?crop=entropy&fit=crop&w=800&q=80" alt="Ameryka Południowa"></div>
+    <div class="model-card">< img src="https://images.unsplash.com/photo-1607746882049-91e8d5f65a0b?crop=entropy&fit=crop&w=800&q=80" alt="Afryka Północna"></div>
+    <div class="model-card">< img src="https://images.unsplash.com/photo-1607746882051-92f6e8a6f6c2?crop=entropy&fit=crop&w=800&q=80" alt="Azja Mniejsza"></div>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section class="contact">
+  <h2>Kontakt</h2>
+  <p>Email: kontakt@premiumskincare.com</p >
+  <p>Instagram: @premiumskincare</p >
+</section>
+
+<!-- Stopka -->
+<footer>
+  © 2026 Premium Skincare Brand. All rights reserved.
+</footer>
+
+<!-- 🌿 Animacja fade-up przy scrollu -->
+<script>
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {threshold:0.1});
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
