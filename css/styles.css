@@ -1,0 +1,206 @@
+/* =========================
+   Podstawowe ustawienia
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;600&family=Montserrat:wght@400;500&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff; /* biały */
+    color: #333333; /* ciemny szary */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* =========================
+   Nagłówek i menu
+========================= */
+header {
+    background-color: #f5f5f5; /* jasny szary jako tło */
+    border-bottom: 1px solid #c0c0c0; /* srebrzysta linia */
+    padding: 20px 40px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 2.5rem;
+    color: #444444; /* ciemny szary */
+    margin: 0;
+}
+
+/* =========================
+   Hero sekcja
+========================= */
+.hero {
+    background-color: #f7e8eb; /* przydymiony jasny róż – jak płatki róży */
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #333333; /* ciemny szary */
+    font-family: 'Playfair Display', serif;
+    font-weight: 300;
+    font-size: 2.2rem;
+    padding: 0 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    font-size: 1.2rem;
+}
+
+/* =========================
+   Sekcja produktów
+========================= */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    background-color: #ffffff; /* biały */
+}
+
+.products .product {
+    width: 280px;
+    text-align: center;
+}
+
+.products .product img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products .product img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.products .product h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    margin: 15px 0 5px;
+    color: #555555; /* średni szary */
+}
+
+.products .product p {
+    font-size: 0.95rem;
+    color: #666666;
+}
+
+/* =========================
+   Sekcja "O nas"
+========================= */
+.about {
+    background-color: #f2f2f2; /* jasny szary */
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 2rem;
+    color: #444444; /* ciemny szary */
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #555555;
+    font-size: 1rem;
+}
+
+/* =========================
+   Sekcja kontaktu
+========================= */
+.contact {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 2rem;
+    color: #444444;
+    margin-bottom: 20px;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px 15px;
+    border: 1px solid #c0c0c0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    resize: none;
+}
+
+.contact button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #d8bfc9; /* delikatny przydymiony róż */
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact button:hover {
+    background-color: #caaeb7; /* ciemniejszy przydymiony róż przy hover */
+}
+
+/* =========================
+   Stopka
+========================= */
+footer {
+    background-color: #f5f5f5; /* jasny szary */
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666666;
+    border-top: 1px solid #c0c0c0; /* srebrna linia */
+}
+
+/* =========================
+   Linie i odstępy między sekcjami
+========================= */
+section {
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 60px;
+    margin-bottom: 60px;
+}
+
+/* =========================
+   Responsywność
+========================= */
+@media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        font-size: 1.6rem;
+        padding: 0 15px;
+    }
+}
